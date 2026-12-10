@@ -48,10 +48,13 @@ nav.scrolled {
 .nav-logo {
   font-family: 'Playfair Display', serif;
   font-size: 1.25rem;
-  color: #fff;
+  color: var(--navy);
   text-decoration: none;
   letter-spacing: 0.03em;
+  transition: color 0.3s;
 }
+
+nav.scrolled .nav-logo { color: #fff; }
 
 .nav-links {
   display: flex;
@@ -60,7 +63,7 @@ nav.scrolled {
 }
 
 .nav-links a {
-  color: rgba(255,255,255,0.75);
+  color: rgba(27,42,74,0.6);
   text-decoration: none;
   font-size: 0.8rem;
   font-weight: 500;
@@ -69,7 +72,12 @@ nav.scrolled {
   transition: color 0.2s;
 }
 
+nav.scrolled .nav-links a { color: rgba(255,255,255,0.75); }
+
 .nav-links a:hover { color: var(--gold); }
+
+.nav-toggle span { background: var(--navy); }
+nav.scrolled .nav-toggle span { background: #fff; }
 
 /* ── HERO ── */
 #hero {
